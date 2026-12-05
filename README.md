@@ -1,4 +1,4 @@
-# DiZO
+# AAAI2027-DiZO
 DiZO is a zeroth-order optimization method for fine-tuning language models. It perturbs model parameters in both directions along several random vectors, groups examples by how much their loss differences vary across directions, and uses those groups to weight the gradient estimates. Gradient estimation uses only forward passes.
 
 | Directory | Experiments | Data source |
@@ -22,4 +22,4 @@ The medium-model launcher is [`dizo.sh`](medium_models/dizo.sh). Use `TASK`, `K`
 ## Outputs
 
 - The large-model pipeline writes checkpoints and JSON evaluation metrics to `large_models/result/`.
-- The medium-model pipeline writes validation and test metrics to `eval_results_<task>.txt` and `test_results_<task>.txt` under `medium_models/result/`.
+- The medium-model pipeline writes validation and test metrics to `medium_models/result/`.
