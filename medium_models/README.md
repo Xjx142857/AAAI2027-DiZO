@@ -34,7 +34,7 @@ data/k-shot-1k-test/SST-2/16-42/
 ```
 
 ## Quick Start
-
+Make sure you have create a result fold.
 Run a default prompt-based experiment:
 
 ```bash
